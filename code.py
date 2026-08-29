@@ -7,6 +7,9 @@ keyboard=KMKKeyboard()
 macros = Macros()
 keyboard.modules.append(macros)
 
+keyboard.col_pins = (board.GP0, board.GP1, board.GP2, board.GP3)
+keyboard.row_pins = (board.GP4,)
+
 #Key 1 is for website
 WEBSITE_LINK = KC.M("https://wecare4cancer.com\n")
 
