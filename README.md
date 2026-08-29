@@ -1,1 +1,1 @@
-
+Hi, This is my first ever prodject for hack club. I am building a hackpad that is blue and gold in honnor of my cousin and my nonprofit Care 4 Cancer at www.wecare4cancer.com. One of the keys will bring you to the webstie and another will type Care 4 Cancer
