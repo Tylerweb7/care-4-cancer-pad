@@ -17,5 +17,5 @@ keyboard.keymap=[
   [WEBSITE_LINK, PHRASE_TEXT, KC.TRNS, KC.TRNS]
 ]
 
-if __name=='__main__':
+if __name__=='__main__':
   keyboard.go()
