@@ -14,8 +14,8 @@ WEBSITE_LINK = KC.M("https://wecare4cancer.com\n")
 PHRASE_TEXT = KC.M("Care 4 Cancer")
 
 keyboard.keymap=[
-  [WEBSITE_LINK<PHRASE_TEXT.KC.TRNS.KC.TRNS]
+  [WEBSITE_LINK,PHRASE_TEXT.KC.TRNS.KC.TRNS]
 ]
 
-if__name=='__main__':
-  keyboard.go
+if __name=='__main__':
+  keyboard.go()
