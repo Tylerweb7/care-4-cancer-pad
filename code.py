@@ -1,0 +1,21 @@
+import board
+from kmk.kmk_keyboard import KMKKeyboard
+from kmk.keys import KC
+from kmk.modules.macros import Macros
+
+keyboard=KMKKeyboard()
+macros = Macros()
+keyboard.modules.append(macros)
+
+#Key 1 is for website
+WEBSITE_LINK = KC.M("https://wecare4cancer.com\n")
+
+# key 2 types care 4 cancer
+PHRASE_TEXT = KC.M("Care 4 Cancer")
+
+keyboard.keymap=[
+  [WEBSITE_LINK<PHRASE_TEXT.KC.TRNS.KC.TRNS]
+]
+
+if__name=='__main__':
+  keyboard.go
